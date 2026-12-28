@@ -1,0 +1,14 @@
+flowchart LR
+  A[SIEM / EDR / IDS / Webhook] --> B[Alert Normalizer]
+  B --> C[Risk Analyzer]
+  C --> D{Ollama local ou règles}
+  D --> E[Client Report]
+  E --> F[Email]
+  E --> G[Teams]
+  E --> H[Slack]
+  C --> I[Human Approval]
+  I --> J[Playbook / Action contrôlée]
+  style A fill:#eef2ff,stroke:#4f46e5
+  style D fill:#f3e8ff,stroke:#9333ea
+  style I fill:#fff7ed,stroke:#ea580c
+  style J fill:#fee2e2,stroke:#dc2626
